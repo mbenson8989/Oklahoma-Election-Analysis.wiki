@@ -15,6 +15,7 @@ Start with the Cedar County audit in Nebraska. That is where the method began. T
 3. [Locked Oklahoma Formula](Locked-Oklahoma-Formula): the equations, how the Oklahoma constant is derived, and a blank fill-in template
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG and of the residual, and the over-ballot check
 5. [Graphs](Graphs): county slope chart, forward-fit scatter, ΔG and residual bars by population, stacked share bars, backward-solve scatter
+6. [Oklahoma County PDF Information](Oklahoma-County-PDF-Information): 77-county PDF of Democratic registration, Democratic governor votes and total governor votes, 2022 vs 2026\*, with download link
 
 ## Statewide at a glance
 
